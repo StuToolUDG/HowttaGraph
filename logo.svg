@@ -1,0 +1,11 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <g stroke="#3b4250" stroke-width="3" stroke-linecap="round">
+        <path d="M16 90L34 40M16 90L62 70M34 40L62 70M34 40L76 24M62 70L76 24M62 70L88 104M76 24L104 62M104 62L88 104M16 90L88 104"/></g>
+      <polyline points="16,90 62,70 76,24 104,62" fill="none" stroke="#e0708f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="90" r="9" fill="#6faa5e"/>
+      <circle cx="34" cy="40" r="8" fill="#16181c" stroke="#5a6170" stroke-width="3"/>
+      <circle cx="62" cy="70" r="8" fill="#d99a45"/>
+      <circle cx="76" cy="24" r="8" fill="#4f97c4"/>
+      <circle cx="88" cy="104" r="8" fill="#16181c" stroke="#5a6170" stroke-width="3"/>
+      <circle cx="104" cy="62" r="9" fill="#9178c2"/>
+      <circle cx="104" cy="62" r="15" fill="none" stroke="#9178c2" stroke-width="2.5" opacity=".7"/></svg>
