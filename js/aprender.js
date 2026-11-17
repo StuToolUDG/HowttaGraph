@@ -493,7 +493,7 @@ async function descargarReconocimiento() {
 // La primera vez que alguien entra se le pide su nombre: es el que aparecerá en su reconocimiento.
 function formularioPerfil(bienvenida) {
   return `<form class="panel profile" id="perfilForm" novalidate>
-    ${bienvenida ? `<span class="brand-mark big" aria-hidden="true"></span>
+    ${bienvenida ? `<img class="brand-logo big" src="logo-claro.svg" alt="" aria-hidden="true">
       <span class="eyebrow">Bienvenido a HowttaGraph</span><h1>Antes de empezar, ¿cómo te llamas?</h1>
       <p class="muted">Tu nombre aparecerá en tu <b>Reconocimiento de ${esc(CURSO.reconocimiento.titulo)}</b> al terminar el curso. Escríbelo como quieres que se lea.</p>`
     : `<span class="eyebrow">Mi perfil</span><h1>Tus datos</h1>
