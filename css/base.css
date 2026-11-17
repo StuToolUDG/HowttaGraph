@@ -38,6 +38,7 @@ header.top h1 span{color:var(--accent)}
 /* ---------- marca ---------- */
 .brand{display:inline-flex;align-items:center;gap:9px;font:500 1.25rem var(--f-display);color:var(--ink);text-decoration:none;letter-spacing:-.02em}
 .brand b{font-weight:600;color:var(--accent)}
+.brand-logo{width:26px;height:26px;flex:none}
 .brand-mark{width:20px;height:20px;border-radius:50%;position:relative;border:3px solid var(--lv1);flex:none}
 .brand-mark::after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--lv4);right:-9px;bottom:-8px;box-shadow:0 0 0 2px var(--panel)}
 
